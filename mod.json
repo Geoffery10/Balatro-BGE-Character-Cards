@@ -1,0 +1,13 @@
+{
+  "id": "bge_deckall",
+  "name": "BGE Character Cards",
+  "display_name": "BGE",
+  "author": ["Geoffery10"],
+  "description": "BGE character art as Balatro card skins, for all four suits: Jack, Queen, King and Ace.",
+  "prefix": "bge",
+  "main_file": "bgeskin.lua",
+  "priority": 0,
+  "badge_colour": "444DC3",
+  "badge_text_colour": "FFFFFF",
+  "version": "1.1.0"
+}
